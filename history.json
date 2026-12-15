@@ -6,5 +6,11 @@
   "label": "gap-up",
   "nifty_prev": 25893.25,
   "pred_gap": 27.25
+ },
+ "2026-12-16": {
+  "gift": 25922.0,
+  "label": "flat",
+  "nifty_prev": 25931.5,
+  "pred_gap": -9.5
  }
 }
