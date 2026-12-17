@@ -8,6 +8,8 @@
   "pred_gap": 27.25
  },
  "2026-12-16": {
+  "actual_gap": -140.349609375,
+  "actual_open": 25791.150390625,
   "gift": 25922.0,
   "label": "flat",
   "nifty_prev": 25931.5,
